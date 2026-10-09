@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+raw_data/
+.DS_Store
+
+# Runtime cache created by the app (rebuilds itself)
+org_financials_cache.json
+
+# Keep only the one data file the app needs; everything else stays local
+*.csv
+!dc_nonprofits_geocoded_final.csv
+dmv_update.zip
+nearby_map.html
+dmv_update.zip
+nearby_map.html
